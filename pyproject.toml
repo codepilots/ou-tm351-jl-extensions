@@ -11,7 +11,7 @@ packages = [{include = "ou_tm351_jl_extensions"}]
 repository = "https://github.com/innovationOUtside/jupyterlab_cell_status_extension"
 
 [tool.poetry.dependencies]
-python = ">=3.8,<3.13"
+python = ">=3.10,<3.13"
 jupyterlab = ">=4.1"
 
 # Branding and OU extensions
@@ -19,7 +19,7 @@ jupyterlab-ou-brand-extension = "^0.2.3" # OU brand extension (favicon, logo)
 
 # Notebook cell tools
 jupyterlab-cell-status-extension = "^0.2.2" # cell execution status; accessibility tools
-jupyterlab-empinken-extension = "^0.6.0" # cell background styling
+jupyterlab-empinken-extension = { git = "https://github.com/codepilots/jupyterlab_empinken_extension.git", branch = "ColourTweak" } # cell background styling (fork: dark-theme colour settings)
 jupyterlab-skip-traceback = "^5.1.0" # skip trackeback / error reporting
 jupyterlab-myst = "^2.4.0" ## MyST parser and styling (markdown cells)
 jupyterlab-spellchecker = "^0.8.4" ## Spellchecker
